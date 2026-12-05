@@ -1,0 +1,4 @@
+slug: zog
+type: github
+remote: mp-lb/zog
+setupCommand: zap task worktree-setup
