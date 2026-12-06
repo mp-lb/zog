@@ -1,4 +1,6 @@
 slug: zog
 type: github
 remote: mp-lb/zog
+emoji: 🐸
+description: Simple Zod-MongoDB integration.
 setupCommand: zap task worktree-setup
