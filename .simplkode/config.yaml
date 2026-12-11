@@ -4,7 +4,7 @@ remote: mp-lb/zog
 emoji: 🐸
 description: Simple Zod-MongoDB integration.
 tags:
-- mp-lb
-- fssstack
-- arcnet
+  - mp-lb
+  - fssstack
+  - arcnet
 setupCommand: zap task worktree-setup
