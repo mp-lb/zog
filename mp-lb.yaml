@@ -1,0 +1,12 @@
+# MAP Lab repo manifest. Edit this file; .simplkode/config.yaml is derived from it.
+slug: zog
+name: Zog
+type: github
+remote: mp-lb/zog
+emoji: 🐸
+description: Simple Zod-MongoDB integration.
+tags:
+  - mp-lb
+  - fssstack
+  - arcnet
+setupCommand: zap task worktree-setup
