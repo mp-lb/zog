@@ -21,7 +21,7 @@ Shared tooling is developed in sibling checkouts under `~/Work`: Zapper (`zapper
 
 Keep project-specific documentation under `docs/`.
 
-This project has no dedicated Forum store or `.forum/` sync configuration. Read shared extensions with `fm read extensions/<extension>/README.md --store mp-lb/fssstack` (list them with `fm ls extensions --store mp-lb/fssstack`).
+This project has no dedicated Forum store or `.forum/` sync configuration. FSS Stack extensions are skills, `fssstack-<extension>` (`fssstack-extend` lists them).
 
 ## Validation
 
