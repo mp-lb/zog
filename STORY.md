@@ -16,4 +16,4 @@ I didn't want an ORM, with its entity classes, decorators and second schema lang
 
 ## Where it's at
 
-Published on npm as `@mp-lb/zog`, with docs at zog.mp-lb.dev. The longer reasoning, including how it compares with Mongoose, MikroORM and Prisma, is in the repo's `docs/why-zog.md`.
+Published on npm as `@mp-lb/zog`, with docs at zog.mplb.dev. The longer reasoning, including how it compares with Mongoose, MikroORM and Prisma, is in the repo's `docs/why-zog.md`.

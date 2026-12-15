@@ -3,13 +3,13 @@ project: zog
 environment: mp-lb
 repository: mp-lb/zog
 vercel:
-  dnsZone: mp-lb.dev
+  dnsZone: mplb.dev
   sites:
     landing-page:
-      domain: zog.mp-lb.dev
+      domain: zog.mplb.dev
       aliases:
-        - domain: zog.mplb.dev
-          dnsZone: mplb.dev
+        - domain: zog.mp-lb.dev
+          dnsZone: mp-lb.dev
       mode: new
       projectName: arcnet.zog.landing-page
       root: apps/docs
