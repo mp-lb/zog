@@ -19,13 +19,13 @@ vercel:
           - src: "/(.*)"
             dest: /__spa-fallback.html
 variables:
-  store: mp-lb/mp-lb
+  store: mplb/mplb
   paths:
     - /admin/standard-variables.json
 secrets:
   sources:
     - key: ARCNET_STANDARD_SECRETS_KEY
-      store: mp-lb/mp-lb
+      store: mplb/mplb
       path: /admin/standard-secrets.json.enc
   consumers:
     deploy:

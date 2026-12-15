@@ -51,7 +51,7 @@ MongoDB is a library dependency tested through existing fixtures and connection 
 
 ### Related tooling
 
-Shared tooling is developed in sibling checkouts under `~/Work`: Zapper (`zapper`) runs tasks, Forum (`forum`) provides `fm`, Tools (`tools`) provides ArcNet, and the FSS Stack store (`mp-lb/fssstack`) and the ArcNet branch of `deploy` own setup conventions. When a change belongs in an owned dependency, inspect and update that source repository as needed, follow its `AGENTS.md`, then rebuild/relink the CLI or update the consuming dependency. Verify the command resolves to the intended build.
+Shared tooling is developed in sibling checkouts under `~/Work`: Zapper (`zapper`) runs tasks, Forum (`forum`) provides `fm`, Tools (`tools`) provides ArcNet, and the FSS Stack store (`mplb/fssstack`) and the ArcNet branch of `deploy` own setup conventions. When a change belongs in an owned dependency, inspect and update that source repository as needed, follow its `AGENTS.md`, then rebuild/relink the CLI or update the consuming dependency. Verify the command resolves to the intended build.
 
 ## Documentation
 
@@ -156,7 +156,7 @@ Push `main` to run the configured delivery workflows for applications and packag
 
 This repo uses ArcNet. `.arcnet/arcnet.yaml` records its configured sources, consumers and selected deployment services. Read that configuration and the repo’s delivery instructions before changing infrastructure. Minimal installations may only manage secrets/variables; do not assume an application is deployed.
 
-Keep deployment build paths, runtime entrypoints, health settings and domains aligned with the actual applications. Local databases are not automatically deployment services. Verify the relevant workflow and runtime result after delivery. To audit the ArcNet setup, follow the [ArcNet audit](https://hyperdoc.forumlabs.net/@/mp-lb/skills/deploy/arcnet/audit.md).
+Keep deployment build paths, runtime entrypoints, health settings and domains aligned with the actual applications. Local databases are not automatically deployment services. Verify the relevant workflow and runtime result after delivery. To audit the ArcNet setup, follow the [ArcNet audit](https://hyperdoc.forumlabs.net/@/mplb/skills/deploy/arcnet/audit.md).
 
 ## ArcNet secrets and variables
 
