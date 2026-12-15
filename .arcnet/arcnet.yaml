@@ -7,6 +7,9 @@ vercel:
   sites:
     landing-page:
       domain: zog.mp-lb.dev
+      aliases:
+        - domain: zog.mplb.dev
+          dnsZone: mplb.dev
       mode: new
       projectName: arcnet.zog.landing-page
       root: apps/docs
