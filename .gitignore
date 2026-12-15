@@ -9,5 +9,4 @@ AGENTS.local.md
 .forum/
 tmp/
 
-# Agent files are compiled from context/index.md via `zap task context-build` and committed.
 **/.pnpm-store/
