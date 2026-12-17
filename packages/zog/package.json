@@ -2,7 +2,7 @@
   "name": "@mp-lb/zog",
   "version": "0.7.0",
   "description": "A tiny Zod-first persistence layer for MongoDB.",
-  "private": false,
+  "private": true,
   "type": "module",
   "repository": {
     "type": "git",

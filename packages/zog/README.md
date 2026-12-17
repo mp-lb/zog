@@ -1,5 +1,7 @@
 # Zog
 
+**Retired.** This library is no longer maintained. For new projects, use the MongoDB driver and Zod directly.
+
 A tiny Zod-first persistence layer for MongoDB.
 
 Zog keeps application models in terms of `id`, stores that key canonically as
